@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>รู้จักฟุตบอล</title>
+  <meta name="claude:search" content="เว็บความรู้ฟุตบอลภาษาไทย มีประวัติ ตำแหน่ง สไตล์การเล่น กติกา และรายการแข่งขัน ธีมสนามกลางคืนสีน้ำเงินเข้มและเขียวมะนาว">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;500;800&display=swap');
+:root{color-scheme:dark;--bg:#071a2b;--panel:#0f2a40;--text:#eef6ff;--lime:#c6f432;--line:#25475f}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Kanit,Tahoma,sans-serif;font-weight:300;line-height:1.7;background:var(--bg);color:var(--text)}
+header{padding:56px 20px 40px;text-align:center;background:radial-gradient(circle at 15% 0,#ffffff55,transparent 35%),radial-gradient(circle at 85% 0,#ffffff55,transparent 35%),repeating-linear-gradient(90deg,#125c36 0 70px,#177043 70px 140px);border-bottom:5px solid var(--lime)}
+header h1{margin:0 0 16px;font-size:clamp(2.2rem,9vw,4.5rem);font-weight:800;line-height:1.4;text-shadow:0 5px 0 #0006}
+nav a{display:inline-block;margin:5px;padding:5px 18px;border-radius:30px;background:#071a2bcc;color:#fff;text-decoration:none;font-weight:500}
+nav a:hover,nav a.on{background:var(--lime);color:#071a2b}
+main{max-width:820px;margin:auto;padding:24px 16px}
+h2{font-size:2rem;font-weight:800;color:var(--lime)}
+h3{margin-top:28px;font-weight:500}
+ul{list-style:none;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+li{padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--lime);border-radius:12px}
+.scroll{overflow-x:auto;border-radius:12px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;background:var(--panel)}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--lime);color:#071a2b}
+svg{border-radius:14px;box-shadow:0 12px 30px #0008}
+footer{margin-top:30px;padding:24px;text-align:center;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+  <!-- ส่วนหัวและเมนู -->
+  <header>
+    <h1>รู้จักฟุตบอล</h1>
+    <nav>
+      <a href="#home">หน้าแรก</a>
+      <a href="#history">ประวัติ</a>
+      <a href="#positions">ตำแหน่ง</a>
+      <a href="#rules">กติกา</a>
+      <a href="#tournaments">การแข่งขัน</a>
+    </nav>
+  </header>
+
+  <main>
+<div class="view" id="v-home">
+    <section>
+      <h2>ยินดีต้อนรับ</h2>
+      <p>เว็บนี้รวมประวัติ ตำแหน่ง สไตล์การเล่น และกติกาฟุตบอล เลือกหัวข้อจากเมนูด้านบนได้เลย</p>
+    <svg viewBox="0 0 320 200" role="img" aria-label="ภาพสนามฟุตบอล" style="width:100%">
+      <rect width="320" height="200" fill="#1b7043"/>
+      <g fill="none" stroke="#fff" stroke-width="2">
+        <rect x="10" y="10" width="300" height="180"/><path d="M160 10V190"/>
+        <circle cx="160" cy="100" r="28"/>
+        <rect x="10" y="50" width="48" height="100"/><rect x="262" y="50" width="48" height="100"/>
+      </g>
+    </svg>
+    </section>
+  </div>
+<div class="view" id="v-history">
+    <section>
+      <h2>ประวัติฟุตบอล</h2>
+      <p>ฟุตบอลเป็นกีฬาประเภททีม แข่งกันสองทีม ทีมละไม่เกิน 11 คน ทีมที่ทำประตูได้มากกว่าเป็นฝ่ายชนะ</p>
+      <ul>
+        <li>สมัยโบราณ: จีนมีการละเล่นเตะลูกหนังเรียกว่า “ชู่จวี” (Cuju)</li>
+        <li>พ.ศ. 2406 (ค.ศ. 1863): อังกฤษก่อตั้งสมาคมฟุตบอล (FA) และวางกติกาสมัยใหม่</li>
+        <li>พ.ศ. 2447 (ค.ศ. 1904): ก่อตั้งสหพันธ์ฟุตบอลนานาชาติ (FIFA)</li>
+        <li>พ.ศ. 2459 (ค.ศ. 1916): ก่อตั้งสมาคมฟุตบอลแห่งสยามในสมัยรัชกาลที่ 6</li>
+        <li>พ.ศ. 2473 (ค.ศ. 1930): ฟุตบอลโลกครั้งแรกที่อุรุกวัย เจ้าภาพได้แชมป์</li>
+      </ul>
+    </section>
+  </div>
+<div class="view" id="v-positions">
+    <section>
+      <h2>ตำแหน่งและสไตล์การเล่น</h2>
+<p>ตัวอย่างแผนการเล่น 4-3-3 (บุกไปทางขวา)</p>
+<svg viewBox="0 0 320 200" role="img" aria-label="แผนการเล่น 4-3-3" style="width:100%"><rect width="320" height="200" rx="10" fill="#1b7043"/><g fill="none" stroke="#fff" stroke-width="2"><rect x="10" y="10" width="300" height="180"/><path d="M160 10V190"/><circle cx="160" cy="100" r="28"/></g><g fill="#ffd43b"><circle cx="28" cy="100" r="8"/><circle cx="85" cy="35" r="8"/><circle cx="75" cy="78" r="8"/><circle cx="75" cy="122" r="8"/><circle cx="85" cy="165" r="8"/><circle cx="150" cy="55" r="8"/><circle cx="130" cy="100" r="8"/><circle cx="150" cy="145" r="8"/><circle cx="240" cy="40" r="8"/><circle cx="260" cy="100" r="8"/><circle cx="240" cy="160" r="8"/></g></svg>
+      <h3>ผู้รักษาประตู (GK)</h3>
+      <div class="scroll"><table>
+        <tr><th>สไตล์</th><th>ลักษณะการเล่น</th></tr>
+        <tr><td>Shot Stopper</td><td>เด่นเรื่องการเซฟลูกยิง</td></tr>
+        <tr><td>Sweeper Keeper</td><td>ออกมาตัดบอลนอกกรอบและช่วยต่อบอล</td></tr>
+      </table></div>
+      <h3>กองหลัง (DF)</h3>
+      <div class="scroll"><table>
+        <tr><th>สไตล์</th><th>ลักษณะการเล่น</th></tr>
+        <tr><td>Stopper</td><td>เข้าปะทะและแย่งบอลเร็ว</td></tr>
+        <tr><td>Ball-Playing Defender</td><td>จ่ายบอลเริ่มเกมจากแนวหลังได้ดี</td></tr>
+        <tr><td>Full Back</td><td>แบ็กริมเส้น เน้นรับและช่วยรุก</td></tr>
+        <tr><td>Wing Back</td><td>ขึ้นลงริมเส้นตลอด เติมเกมรุกสูง</td></tr>
+      </table></div>
+      <h3>กองกลาง (MF)</h3>
+      <div class="scroll"><table>
+        <tr><th>สไตล์</th><th>ลักษณะการเล่น</th></tr>
+        <tr><td>Defensive Midfielder</td><td>ตัดเกมหน้าแนวรับ</td></tr>
+        <tr><td>Box-to-Box</td><td>วิ่งช่วยทั้งรุกและรับ</td></tr>
+        <tr><td>Deep-Lying Playmaker</td><td>คุมจังหวะและจ่ายบอลจากแดนลึก</td></tr>
+        <tr><td>Attacking Midfielder</td><td>สร้างโอกาสหลังกองหน้า</td></tr>
+      </table></div>
+      <h3>กองหน้าและปีก (FW)</h3>
+      <div class="scroll"><table>
+        <tr><th>สไตล์</th><th>ลักษณะการเล่น</th></tr>
+        <tr><td>Winger</td><td>ใช้ความเร็วริมเส้นและเปิดบอล</td></tr>
+        <tr><td>Inside Forward</td><td>ตัดจากริมเส้นเข้าในเพื่อยิง</td></tr>
+        <tr><td>Target Man</td><td>ตัวใหญ่ พักบอลและโหม่งดี</td></tr>
+        <tr><td>Poacher</td><td>หาช่องจบสกอร์ในกรอบเขตโทษ</td></tr>
+        <tr><td>False 9</td><td>กองหน้าที่ถอยลงมาเชื่อมเกม</td></tr>
+      </table></div>
+    </section>
+  </div>
+<div class="view" id="v-rules">
+    <section>
+      <h2>กติกาสำคัญ</h2>
+      <ul>
+        <li>เวลาแข่ง: สองครึ่ง ครึ่งละ 45 นาที พักไม่เกิน 15 นาที และมีทดเวลาบาดเจ็บ</li>
+        <li>การได้ประตู: ลูกต้องข้ามเส้นประตูทั้งใบ</li>
+        <li>ล้ำหน้า: ตอนเพื่อนส่งบอล ผู้รับอยู่ในแดนคู่แข่ง ใกล้เส้นประตูกว่าทั้งบอลและผู้เล่นคู่แข่งคนรองสุดท้าย และเข้าไปมีส่วนกับการเล่น</li>
+        <li>แฮนด์บอล: ผู้เล่นทั่วไปเจตนาใช้มือหรือแขนเล่นบอลถือว่าผิด</li>
+        <li>ฟาวล์: ได้ฟรีคิก ถ้าเป็นฟาวล์โดยตรงในเขตโทษของฝ่ายที่ทำผิดจะได้จุดโทษ</li>
+        <li>ใบโทษ: ใบเหลืองคือเตือน ใบเหลืองสองใบหรือใบแดงต้องออกจากสนาม</li>
+        <li>บอลออกข้าง: เริ่มใหม่ด้วยการทุ่ม</li>
+        <li>บอลออกเส้นหลัง: ฝ่ายรุกทำออกได้ลูกตั้งเตะจากประตู ฝ่ายรับทำออกได้เตะมุม</li>
+      </ul>
+    </section>
+  </div>
+<div class="view" id="v-tournaments">
+    <section>
+      <h2>รายการแข่งขันสำคัญ</h2>
+      <ul>
+        <li>ฟุตบอลโลก (FIFA World Cup): ทีมชาติจากทั่วโลก จัดทุก 4 ปี</li>
+        <li>ฟุตบอลโลกหญิง: ทีมชาติหญิง จัดทุก 4 ปี</li>
+        <li>ยูโร (UEFA EURO): ชิงแชมป์ทีมชาติยุโรป</li>
+        <li>เอเชียนคัพ (AFC Asian Cup): ชิงแชมป์ทีมชาติเอเชีย</li>
+        <li>ยูฟ่าแชมเปียนส์ลีก: สโมสรชั้นนำของยุโรป</li>
+        <li>ไทยลีก: ลีกอาชีพสูงสุดของไทย</li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+  <footer>จัดทำโดย: นาย กิตติพัศ อี้พุก 684230024 68/45
+  </footer>
+<script>
+function show(){
+  var n=location.hash.slice(1);
+  if(!document.getElementById('v-'+n)) n='home';
+  document.querySelectorAll('.view').forEach(function(v){v.hidden=v.id!=='v-'+n});
+  document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.hash==='#'+n)});
+  scrollTo(0,0);
+}
+addEventListener('hashchange',show); show();
+</script>
+</body>
+</html>
